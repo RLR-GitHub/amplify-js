@@ -39,7 +39,7 @@
 	},
 	"dependencies": {
 		"qrcode": "^1.4.4",
-		"uuid": "^8.2.0"
+		"uuid": "^14.0.0"
 	},
 	"devDependencies": {
 		"@aws-amplify/auth": "4.3.4",
